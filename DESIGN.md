@@ -1,5 +1,7 @@
 # Rev-Socia:
 
+#### Link To Design Folder: https://github.com/ghildiyal-ashutosh/Rev-Socia/tree/master/Design
+
 Rev-Socia is a social platform for reviewers. The platform will have reviews about 
 movies, products, automobiles, books, restaurants, hotels, food etc. This data will be
 fetched using apis from yelp, amazon and google. A product can have different reviews 
