@@ -2,7 +2,7 @@ USE CASE 1:[Use Case-1](https://github.com/ghildiyal-ashutosh/Rev-Socia/wiki/USE
 
 USE CASE 2: [Use Case-2](https://github.com/ghildiyal-ashutosh/Rev-Socia/wiki/USE-CASE-2)
 
-USE CASE 3:
+USE CASE 3: [Use Case-3](https://github.com/ghildiyal-ashutosh/Rev-Socia/wiki/USE-CASE-3)
 
 USE CASE 4:
 
