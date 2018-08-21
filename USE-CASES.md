@@ -14,7 +14,7 @@ USE CASE 7: [Use Case-7](https://github.com/ghildiyal-ashutosh/Rev-Socia/wiki/US
 
 USE CASE 8:  [Use Case-8](https://github.com/ghildiyal-ashutosh/Rev-Socia/wiki/USE-CASE-8)
 
-USE CASE 9:
+USE CASE 9: [Use Case-9](https://github.com/ghildiyal-ashutosh/Rev-Socia/wiki/USE-CASE-9)
 
 USE CASE 10:
 
