@@ -12,7 +12,7 @@ USE CASE 6:[Use Case-6](https://github.com/ghildiyal-ashutosh/Rev-Socia/wiki/USE
 
 USE CASE 7: [Use Case-7](https://github.com/ghildiyal-ashutosh/Rev-Socia/wiki/USE-CASE-7)
 
-USE CASE 8:
+USE CASE 8:  [Use Case-8](https://github.com/ghildiyal-ashutosh/Rev-Socia/wiki/USE-CASE-8)
 
 USE CASE 9:
 
