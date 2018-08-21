@@ -1,0 +1,2 @@
+User searches:
+1. A reviewer can search work according to his/her fields of interest. As he includes a field in his area of interest system searches for work that belongs to that category and renders it on reviewer's profile.
