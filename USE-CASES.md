@@ -8,9 +8,9 @@ USE CASE 4:[Use Case-4](https://github.com/ghildiyal-ashutosh/Rev-Socia/wiki/USE
 
 USE CASE 5:[Use Case-5](https://github.com/ghildiyal-ashutosh/Rev-Socia/wiki/USE-CASE-5)
 
-USE CASE 6:
+USE CASE 6:[Use Case-6](https://github.com/ghildiyal-ashutosh/Rev-Socia/wiki/USE-CASE-6)
 
-USE CASE 7:
+USE CASE 7: [Use Case-7](https://github.com/ghildiyal-ashutosh/Rev-Socia/wiki/USE-CASE-7)
 
 USE CASE 8:
 
