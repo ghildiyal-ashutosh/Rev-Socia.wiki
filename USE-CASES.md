@@ -1,6 +1,6 @@
-USE CASE 1:
+USE CASE 1:[Use Case-1](https://github.com/ghildiyal-ashutosh/Rev-Socia/wiki/USE-CASE-1)
 
-USE CASE 2:
+USE CASE 2: 
 
 USE CASE 3:
 
