@@ -6,7 +6,7 @@ Once you have this repo on your system you need to make the following changes:
 
 Server-Side:
 
-1.comment out the mongoose.connect statement in server.js file. 
+1. comment out the mongoose.connect statement in server.js file. 
 
 2. Write this new statement :  mongoose.connect('mongodb://127.0.0.1/name of your local database');
 
@@ -18,7 +18,7 @@ Server-Side:
 
 Client-Side:
 
-1.Remover server.js file from Rev-Socia Folder.
+1. Remover server.js file from Rev-Socia Folder.
 
 2. Make one small change in package-json file : replace ng server.js with ng serve 
 
